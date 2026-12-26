@@ -236,7 +236,7 @@ After completing this project, you should understand:
 
 **Neural Networks Explained From Scratch | Complete Deep Learning Tutorial with Python & TensorFlow**
 
-📺 YouTube: [ADD YOUR PUBLISHED VIDEO LINK]
+📺 YouTube: [https://youtu.be/684JKR5e6lI]
 
 The tutorial covers the mathematical foundations, working principles, and practical implementation of neural networks.
 
